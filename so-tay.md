@@ -511,3 +511,4 @@ Tham chiếu Điều 55 về thu hồi và xử lý thực phẩm không bảo �
 | **Kỹ thuật và nội dung** | Điểm phát, đích QR, danh mục nút, phiên bản RODES, bằng chứng kiểm thử, phạm vi nhật ký, thời hạn lưu, hợp đồng nhà cung cấp và phương án ứng phó. |
 
 **Phiên bản 2.0   •   Ngày hiệu lực, người phê duyệt và phạm vi ban hành đang chờ xác nhận.**
+Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG ở cuối hướng dẫn này.” 

@@ -1,343 +1,513 @@
-# StrideFit — Sổ tay chính sách khách hàng
+**PHIÊN BẢN 2.0     /     TÀI LIỆU DỰ ÁN**
 
-## 1. Giới thiệu sổ tay
+**SỔ TAY CHÍNH SÁCH, VẬN HÀNH**  
+**& TRẢI NGHIỆM KHÁCH HÀNG**
 
-Sổ tay này là nguồn thông tin chính thức duy nhất về cách StrideFit bán hàng, giao hàng, đổi trả và hoàn tiền. StrideFit là một nhà bán lẻ đồ thể thao mẫu (quần áo, giày và phụ kiện chạy bộ, tập gym, yoga, dã ngoại) với 12 cửa hàng và trang bán hàng trực tuyến stridefit.example.
+**DỰ ÁN VINAMILK MILK TALES**
 
-Sổ tay được viết cho hai người đọc cùng lúc: khách hàng, và **Stridey** — trợ lý AI của StrideFit, chỉ trả lời khách dựa trên những gì ghi trong sổ tay này. Vì vậy mỗi quy định chỉ nêu một lần, kèm con số, đơn vị và điều kiện ngay trong cùng một câu.
+Áp dụng cho giai đoạn Pilot 90 ngày và chuẩn hóa thương mại
 
-| Mục | Chi tiết |
-| --- | --- |
-| Phiên bản | 2.1, hiệu lực từ 01/11/2026 |
-| Phạm vi áp dụng | Đơn mua tại stridefit.example, ứng dụng StrideFit và mọi cửa hàng StrideFit |
-| Đơn vị tiền | Đồng Việt Nam (đ), giá đã gồm VAT |
-| Bộ phận phụ trách | Phòng Trải nghiệm khách hàng, cx@stridefit.example |
-| Chu kỳ rà soát | 6 tháng một lần, hoặc khi có quy định thay đổi |
+**Một hộp sữa ấm. Một câu chuyện mới mỗi tối.**
 
-> Đây là tài liệu mẫu phục vụ đào tạo. StrideFit, mức giá và thông tin liên hệ đều là giả định.
+| Kiểm soát tài liệu | Phạm vi sử dụng |
+| :---- | :---- |
+| **Trạng thái** | Dự thảo phục vụ thử nghiệm và thẩm định. Chưa có xác nhận ban hành của Vinamilk hoặc xác nhận sản phẩm đã được bán. |
+| **Người sử dụng** | Phụ huynh tra cứu trải nghiệm dự kiến. Nhân viên vận hành và Vinabee dùng làm tài liệu đối chiếu sau khi được phê duyệt. |
+| **Cơ sở nghiệp vụ** | Thông số và điều kiện trong hồ sơ dự án. Khi giao dịch thực tế, kiểm tra điều khoản đã công bố cho đúng kênh và đơn hàng. |
+| **Hiệu lực** | Chờ xác nhận ngày áp dụng, phạm vi điểm bán và người phê duyệt. Không dùng bản này để tự cấp quyền lợi hoặc từ chối yêu cầu của khách. |
 
-## 2. Đặt hàng và thanh toán
+## **Quy tắc sử dụng**
 
-Khách có thể đặt hàng trên website, ứng dụng hoặc tại cửa hàng, và được hủy đơn miễn phí cho đến khi đơn chuyển sang trạng thái Đã đóng gói.
+Các mức phí, thời hạn và giới hạn dưới đây là chuẩn của đề bài Pilot. Các bước xử lý nội bộ là đề xuất triển khai. Nếu thông tin thực tế khác tài liệu, giữ lại căn cứ giao dịch và chuyển nhân viên xác minh trước khi trả lời.
 
-### 2.1 Kênh đặt hàng
+**Áp dụng nguyên tắc thận trọng khi liên quan đến an toàn thực phẩm, dữ liệu trẻ em hoặc nội dung có nguy cơ gây hại.**
 
-| Kênh | Giờ hoạt động | Ghi chú |
-| --- | --- | --- |
-| Website stridefit.example | 24/7 | Đủ sản phẩm, đủ phương thức thanh toán |
-| Ứng dụng StrideFit (iOS, Android) | 24/7 | Ưu đãi riêng trên ứng dụng, theo dõi đơn |
-| Cửa hàng StrideFit (12 điểm) | 9:00 đến 21:30 hằng ngày | Thử đồ, nhận đơn đặt online, trả hàng trực tiếp |
-| Hotline 1900 0000 | 8:00 đến 21:00 hằng ngày | Đặt qua điện thoại, chỉ thanh toán khi nhận hàng |
+**TRA CỨU NHANH**
 
-### 2.2 Phương thức thanh toán
+# **Mục lục và tình huống ưu tiên**
 
-| Phương thức | Online | Tại cửa hàng | Giới hạn |
-| --- | --- | --- | --- |
-| Thanh toán khi nhận hàng (COD) | Có | Không áp dụng | Đơn tối đa 5.000.000 đ |
-| Thẻ Visa, Mastercard, JCB | Có | Có | Không giới hạn |
-| Thẻ ATM nội địa (NAPAS) | Có | Có | Không giới hạn |
-| Ví điện tử: MoMo, ZaloPay, VNPay | Có | Có | Theo hạn mức của ví |
-| Chuyển khoản ngân hàng | Có | Không | Đơn được giữ 24 giờ chờ thanh toán |
-| Thẻ quà tặng StrideFit | Có | Có | Theo số dư thẻ |
+Chọn chương theo việc cần giải quyết. Các số trang áp dụng cho bản PDF.
 
-### 2.3 Trạng thái đơn hàng
+| Chương | Nội dung | Trang |
+| :---- | :---- | :---- |
+| **01** | Sản phẩm, khách hàng và truyền thông | 03 |
+| **02** | Danh mục, giá và quy đổi quy cách | 04 |
+| **03** | Đặt hàng, thanh toán, hủy và điều chỉnh | 05 |
+| **04** | Giao nhận, kiểm hàng và sự cố | 06 |
+| **05** | Đổi trả, kiểm định và hoàn tiền | 07 |
+| **06** | Web App kể chuyện và thẻ QR động | 08–09 |
+| **07** | Chất lượng sản phẩm và hỗ trợ QR | 10 |
+| **08** | Hội viên KidClub và sử dụng điểm | 11 |
+| **09** | Quyền riêng tư và bảo vệ dữ liệu trẻ em | 12 |
+| **10** | Quản trị rủi ro và 8 kịch bản xử lý | 13–15 |
+| **11** | Kênh hỗ trợ, chuyển tiếp và 20 câu hỏi thường gặp | 16–18 |
 
-Mỗi đơn đi qua năm trạng thái: **Đã đặt**, **Đã xác nhận**, **Đã đóng gói**, **Đang giao**, **Đã giao**. Khách xem trạng thái trong ứng dụng, trên website ở mục Đơn hàng của tôi, và nhận SMS mỗi lần trạng thái thay đổi.
+## **Ba tình huống cần xử lý ngay**
 
-### 2.4 Thay đổi hoặc hủy đơn
+Sữa có dấu hiệu bất thường • Ngừng sử dụng, giữ bao bì và thông tin lô nếu an toàn. Chuyển bộ phận chất lượng ngay cả khi hộp đã mở. Xem trang 10\.
 
-- **Trước khi Đã đóng gói:** khách được hủy đơn hoặc đổi cỡ, màu, địa chỉ miễn phí trong mục Đơn hàng của tôi hoặc qua hotline.
-- **Sau khi Đã đóng gói:** đơn không thể thay đổi. Khách có thể từ chối nhận hàng hoặc trả hàng theo mục 4.
-- **Đơn đã thanh toán trước bị hủy** được hoàn về phương thức thanh toán ban đầu trong 5 đến 7 ngày làm việc.
-- **Đơn chuyển khoản chưa thanh toán** tự động hủy sau 24 giờ.
+Truyện không phù hợp • Dừng kể, không gửi thông tin của trẻ. Báo cho nhân viên để chuyển chuyên gia nội dung. Xem trang 09 và 13\.
 
-## 3. Vận chuyển và giao hàng
+Mã dẫn đến trang lạ • Đóng trang, không nhập dữ liệu. Báo qua tổng đài 1900 636 979 trong khung 8:00–21:00 hoặc Vinabee 24/7. Xem trang 10\.
 
-Giao hàng tiêu chuẩn miễn phí cho đơn từ 800.000 đ trở lên; đơn dưới mức này tính phí 30.000 đ.
+**Trang 19   /   Căn cứ pháp lý và danh sách nội dung cần phê duyệt.**
 
-### 3.1 Hình thức, phí và thời gian giao
+**CHƯƠNG  01**
 
-| Hình thức | Phí | Hà Nội và TP. Hồ Chí Minh | Tỉnh thành khác |
-| --- | --- | --- | --- |
-| Tiêu chuẩn | 30.000 đ, miễn phí từ 800.000 đ | 1 đến 2 ngày làm việc | 3 đến 5 ngày làm việc |
-| Nhanh | 55.000 đ | Ngày làm việc kế tiếp | 2 đến 3 ngày làm việc |
-| Trong ngày | 45.000 đ | Trong ngày nếu đặt trước 14:00 | Không áp dụng |
-| Nhận tại cửa hàng | Miễn phí | Sẵn sàng sau 2 giờ nếu cửa hàng còn hàng | Sẵn sàng sau 2 giờ nếu cửa hàng còn hàng |
+# **Sản phẩm, khách hàng và truyền thông**
 
-Ngày làm việc là từ thứ Hai đến thứ Bảy, không tính ngày lễ. Thời gian giao tính từ lúc đơn Đã xác nhận. StrideFit chỉ giao hàng trong lãnh thổ Việt Nam.
+Vinamilk Milk Tales – Sữa Hạt Ngũ Cốc Chúc Ngủ Ngon là tên sản phẩm trong dự án. Tên gọi không phải cam kết về hiệu quả sử dụng.
 
-### 3.2 Theo dõi đơn
+## **1.1   Trải nghiệm gia đình**
 
-Khi đơn chuyển sang Đang giao, khách nhận đường dẫn theo dõi qua SMS và email. Đường dẫn này cũng có trong mục Đơn hàng của tôi.
+Thức uống sữa yến mạch, hạt sen và chuối chín nghiền được thiết kế cho khoảng thời gian thư giãn buổi tối của trẻ 3–11 tuổi. Phụ huynh mua sản phẩm, quét mã và duyệt truyện. Trẻ nghe kể hoặc cùng đọc với cha mẹ.
 
-### 3.3 Kiểm hàng khi nhận
+Sản phẩm sữa không dành cho trẻ dưới 3 tuổi ( tuổi uống sữa là từ 3 tuổi trở lên với trẻ dưới 3 tuổi uống lâu có thể rối loạn tiêu hoá)
 
-Khách được mở kiện và kiểm tra sản phẩm trước mặt nhân viên giao hàng trước khi nhận. Khách không được mặc thử hoặc đi thử tại chỗ.
+| Nhóm | Đối tượng | Cách giới thiệu |
+| :---- | :---- | :---- |
+| **PK1** | Phụ huynh 28–38 tuổi có con 3–6 tuổi | Gợi ý tạo thói quen kể chuyện trước giờ ngủ. Cha mẹ có thể dừng giữa truyện để con dự đoán. |
+| **PK2** | Phụ huynh 32–42 tuổi có con 7–11 tuổi | Cha mẹ đọc trước rồi kể lại hoặc cùng đọc, hạn chế để trẻ tự xem màn hình giải trí. |
 
-### 3.4 Giao hàng không thành công
+## **1.2   Nội dung truyền thông**
 
-- Đơn vị vận chuyển giao tối đa 3 lần trong 3 ngày làm việc khác nhau.
-- Sau lần thứ ba không thành công, kiện hàng được chuyển về StrideFit và đơn bị hủy.
-- Đơn đã thanh toán trước được hoàn toàn bộ tiền hàng, trừ phí vận chuyển đã trả.
+**“Một hộp sữa ấm. Một câu chuyện mới mỗi tối.”**
 
-### 3.5 Giao trễ, thất lạc hoặc hư hỏng
+“Quét mã QR trên hộp – cùng con mở trang truyện của tối nay.”
 
-- **Giao trễ:** nếu kiện hàng trễ quá 3 ngày làm việc so với thời gian cam kết, StrideFit hoàn phí vận chuyển.
-- **Thất lạc:** nếu đơn vị vận chuyển xác nhận thất lạc, StrideFit gửi lại miễn phí hoặc hoàn toàn bộ tiền, tùy khách chọn.
-- **Hư hỏng khi vận chuyển:** khách báo trong 48 giờ kể từ khi nhận, kèm ảnh kiện hàng và sản phẩm. StrideFit đổi sản phẩm mới hoặc hoàn toàn bộ tiền.
+Mã QR điều hướng đến Web App tạo truyện. Nội dung do phụ huynh chủ động chọn theo nút gợi ý và đọc duyệt trước khi kể cho con. Khi phát thẻ rời, chỉ đúng vị trí mã trên thẻ kèm sản phẩm.
 
-## 4. Đổi trả và hoàn tiền
+Thông điệp gợi mở trải nghiệm gia đình. Không cam kết mỗi lần quét cho kết quả khác nhau. Không quảng bá tác dụng điều trị, giấc ngủ, tăng trưởng, nhận thức hoặc miễn dịch. Không tự thêm chứng nhận hay tuyên bố dẫn đầu.
 
-Khách được trả phần lớn sản phẩm trong 30 ngày kể từ ngày nhận hàng (45 ngày với hội viên StrideClub hạng Vàng) và được hoàn đủ tiền, với điều kiện sản phẩm chưa mặc, chưa giặt và còn nguyên tem mác.
+## **1.3   Hình ảnh và duyệt nội dung**
 
-### 4.1 Điều kiện trả hàng
+Dùng tranh cổ tích, ánh đèn ngủ ấm và hai nhân vật gốc Bò, Thỏ của dự án Vinamilk. Không sao chép linh vật bên thứ ba hoặc dùng khuôn mặt người thật.
 
-Sản phẩm được nhận trả khi đáp ứng đủ bốn điều kiện:
+| Xanh đêm dịu | Xanh thiên thanh nhạt | Vàng bơ | Trắng kem vani |
+| :---- | :---- | :---- | :---- |
+| **\#3E567B** | \#B5D1E2 | \#F9E498 | \#F8F4E8 |
 
-1. Trả trong 30 ngày kể từ ngày nhận hàng (hoặc ngày mua, với đơn mua tại cửa hàng). Hội viên hạng Vàng được 45 ngày.
-2. Sản phẩm chưa mặc, chưa giặt, không hư hỏng. Giày chỉ được đi thử trong nhà và đế phải sạch.
-3. Còn nguyên tem mác; giày phải kèm hộp gốc.
-4. Khách có bằng chứng mua hàng: mã đơn, hóa đơn, hoặc số điện thoại đã dùng để đặt đơn.
+**Trước phát hành, Marketing đối chiếu bản mẫu với hồ sơ sản phẩm. Pháp chế duyệt câu chữ, quyền hình ảnh và phiên bản dùng tại từng điểm chạm.**
 
-### 4.2 Sản phẩm không được trả
+**CHƯƠNG  02**
 
-| Sản phẩm | Lý do |
-| --- | --- |
-| Đồ lót, áo ngực thể thao, tất và đồ bơi đã mở niêm phong | Vệ sinh |
-| Hàng Final Sale (có nhãn Final Sale, giảm từ 50% trở lên) | Hàng thanh lý |
-| Sản phẩm in tên hoặc số theo yêu cầu | Làm riêng theo đơn |
-| Thẻ quà tặng | Giá trị trả trước |
-| Bình nước và dụng cụ bảo vệ răng đã mở | Vệ sinh |
+# **Danh mục, giá và quy đổi quy cách**
 
-Các sản phẩm trên vẫn được trả nếu bị lỗi khi nhận, hoặc StrideFit giao nhầm hàng.
+Quy cách tham chiếu của Milk Tales là hộp giấy 180 ml. Dữ liệu giá còn trống. Chỉ báo giá sau khi đối chiếu đúng sản phẩm, quy cách và kênh bán.
 
-### 4.3 Các bước trả hàng
+## **2.1   Sữa Hạt Ngũ Cốc Chúc Ngủ Ngon**
 
-1. Mở mục Đơn hàng của tôi trên ứng dụng hoặc website và chọn **Yêu cầu trả hàng**, hoặc gọi 1900 0000.
-2. Chọn lý do và cách trả: đơn vị vận chuyển đến lấy, hoặc mang đến bất kỳ cửa hàng StrideFit nào.
-3. Đóng gói sản phẩm cùng tem mác và hộp. Nếu chọn lấy tận nơi, in hoặc đưa mã trả hàng cho nhân viên giao nhận.
-4. StrideFit kiểm tra sản phẩm trong 2 ngày làm việc kể từ khi nhận được.
-5. Tiền được hoàn sau khi sản phẩm đạt kiểm tra.
+| Quy cách | Giá niêm yết | Cách quy đổi |
+| :---- | :---- | :---- |
+| **Hộp lẻ 180 ml** | \[CẬP NHẬT THEO BẢNG GIÁ NIÊM YẾT VINAMILK\] | Gọi H là giá một hộp. Một hộp tương ứng 180 ml. |
+| **Lốc 4 hộp** | \[CẬP NHẬT THEO BẢNG GIÁ NIÊM YẾT VINAMILK\] | Gọi L là giá lốc. Một lốc \= 720 ml. Giá mỗi hộp \= L ÷ 4\. |
+| **Thùng 24 hộp** | \[CẬP NHẬT THEO BẢNG GIÁ NIÊM YẾT VINAMILK\] | Gọi T là giá thùng. Một thùng \= 6 lốc \= 8.640 ml. Giá mỗi hộp \= T ÷ 24\. Giá mỗi lốc \= T ÷ 6\. |
 
-### 4.4 Phí vận chuyển khi trả hàng
+Trong đó: H= 13.000 đồng, L=48.000 đồng, T=270.000 đồng, (do mua số lượng càng lớn chiết khấu càng cao nên khi mua theo lốc hoặc thùng khách hàng sẽ nhận được mức giá ưu đãi hơn)
 
-| Lý do trả | Lấy tận nơi | Mang đến cửa hàng |
-| --- | --- | --- |
-| Đổi ý, đặt nhầm cỡ | Trừ 30.000 đ vào tiền hoàn | Miễn phí |
-| Sản phẩm lỗi, giao nhầm, hư hỏng khi vận chuyển | Miễn phí | Miễn phí |
+Khi so sánh cùng dung tích, 4 × H là tổng giá 4 hộp mua lẻ. Tương tự, 24 × H hoặc 6 × L là tổng giá mua theo từng quy cách. Không dùng các kết quả này thay giá bán lốc hoặc thùng.
 
-### 4.5 Hình thức và thời gian hoàn tiền
+## **2.2   Sản phẩm tham chiếu**
 
-| Thanh toán ban đầu | Hoàn về | Thời gian sau khi đạt kiểm tra |
-| --- | --- | --- |
-| Thẻ tín dụng hoặc ghi nợ | Chính thẻ đó | 5 đến 7 ngày làm việc |
-| Ví điện tử | Chính ví đó | 1 đến 3 ngày làm việc |
-| Chuyển khoản | Tài khoản đã chuyển | 3 đến 5 ngày làm việc |
-| Thanh toán khi nhận hàng (COD) | Tài khoản ngân hàng do khách cung cấp | 3 đến 5 ngày làm việc |
-| Thẻ quà tặng | Số dư thẻ quà tặng | Trong 24 giờ |
-| Tiền mặt tại cửa hàng | Tiền mặt tại cửa hàng | Ngay lập tức |
+| Dòng sản phẩm | Căn cứ tra giá đã bao gồm VAT |
+| :---- | :---- |
+| **Sữa tươi tiệt trùng Vinamilk 100%** | Tra đúng quy cách tại new.vinamilk.com.vn hoặc cửa hàng Giấc Mơ Sữa Việt. |
+| **Sữa hạt Vinamilk** | Đối chiếu tên sản phẩm và quy cách tại cùng kênh. Không chuyển giá giữa các dòng. |
 
-Phí vận chuyển ban đầu chỉ được hoàn khi việc trả hàng do lỗi của StrideFit hoặc do sản phẩm lỗi. Điểm đã tích cho sản phẩm bị trả sẽ bị trừ khỏi tài khoản hội viên.
+## **2.3   Đơn định kỳ và phí giao tiêu chuẩn**
 
-### 4.6 Khi yêu cầu trả hàng bị từ chối
+Chưa có tỷ lệ chiết khấu, kỳ áp dụng hoặc quy tắc cộng dồn được cung cấp. Chỉ ghi nhận giảm giá khi có điều kiện niêm yết phù hợp. Đơn định kỳ từ 1 thùng được miễn phí giao tiêu chuẩn theo hồ sơ dự án.
 
-Nếu sản phẩm không đạt kiểm tra, StrideFit liên hệ khách kèm ảnh và lý do, rồi gửi trả sản phẩm miễn phí. Khách không đồng ý có thể yêu cầu trưởng nhóm Trải nghiệm khách hàng xem xét lại (mục 10).
+Đơn thường từ 300.000 đ, Sao Bạc từ 150.000 đ và mọi đơn của Mặt Trời Vàng được miễn phí giao tiêu chuẩn. Chi tiết giao nhanh xem chương 4\.
 
-## 5. Đổi hàng và bảng kích cỡ
+**Vinabee không điền số tiền ước tính vào ô giá trống. Nếu chưa tra được giá, mời khách chọn kênh mua hoặc gặp nhân viên.**
 
-Mỗi đơn được đổi cỡ hoặc đổi màu miễn phí một lần trong 30 ngày kể từ ngày nhận hàng, theo cùng điều kiện sản phẩm như khi trả hàng (mục 4.1).
+**CHƯƠNG  03**
 
-### 5.1 Quy định đổi hàng
+# **Đặt hàng, thanh toán, hủy và điều chỉnh**
 
-- **Lần đổi đầu tiên của mỗi đơn:** miễn phí, gồm cả lấy hàng tận nơi và giao sản phẩm mới.
-- **Các lần đổi tiếp theo trên cùng đơn:** phí vận chuyển 30.000 đ mỗi lần, hoặc miễn phí tại cửa hàng.
-- **Chênh lệch giá:** sản phẩm mới đắt hơn thì khách trả thêm phần chênh; rẻ hơn thì phần chênh được hoàn theo mục 4.5.
-- **Hết hàng:** nếu cỡ hoặc màu muốn đổi đã hết, khách chọn sản phẩm khác hoặc nhận hoàn đủ tiền.
-- **Sản phẩm thuộc mục 4.2** không được đổi, trừ khi bị lỗi.
+Xác nhận đúng quy cách, số lượng, phí giao, điểm sử dụng và tổng tiền trước khi đặt. Thao tác mua hàng tách biệt với việc quét mã kể chuyện.
 
-### 5.2 Bảng cỡ áo và quần
+## **3.1   Từ giỏ hàng đến xác nhận**
 
-| Cỡ | Ngực (cm) | Eo (cm) | Hông (cm) | Chiều cao tham khảo (cm) |
-| --- | --- | --- | --- | --- |
-| XS | 78 đến 84 | 62 đến 68 | 84 đến 90 | 150 đến 160 |
-| S | 84 đến 90 | 68 đến 74 | 90 đến 96 | 155 đến 165 |
-| M | 90 đến 96 | 74 đến 80 | 96 đến 102 | 160 đến 172 |
-| L | 96 đến 102 | 80 đến 86 | 102 đến 108 | 168 đến 178 |
-| XL | 102 đến 110 | 86 đến 94 | 108 đến 114 | 174 đến 184 |
-| XXL | 110 đến 118 | 94 đến 102 | 114 đến 120 | 180 đến 190 |
+Chọn sản phẩm trên new.vinamilk.com.vn hoặc Ứng dụng Vinamilk. Kiểm tra giỏ hàng, chọn giao hàng hoặc nhận tại cửa hàng, chọn cách thanh toán rồi lưu mã đơn. Khi mua trực tiếp, xác nhận giá và phương thức thanh toán tại quầy.
 
-Nếu số đo nằm giữa hai cỡ, chọn cỡ nhỏ hơn cho đồ bó và quần legging, chọn cỡ lớn hơn cho áo khoác và hoodie.
+| Phương thức | Điều kiện và cách xử lý |
+| :---- | :---- |
+| **Trả khi nhận hàng (COD)** | Chỉ áp dụng cho đơn online, tối đa 3.000.000 đ. Nếu vượt trần, chọn phương thức khác đang hiển thị. |
+| **Thẻ quốc tế** | Visa, Mastercard và JCB. Kiểm tra kết quả giao dịch trước khi thử lại. |
+| **ATM nội địa** | Thanh toán qua NAPAS theo hướng dẫn trên kênh đặt hàng. |
+| **Ví điện tử** | MoMo, ZaloPay hoặc VNPay. Đối chiếu số tiền và trạng thái đơn sau khi thanh toán. |
+| **Chuyển khoản VietQR** | Giữ đơn tối đa 24 giờ. Dùng mã thanh toán trong đơn. Mã kể chuyện không dùng để chuyển tiền. |
+| **Phiếu quà tặng điện tử Vinamilk** | Kiểm tra điều kiện trên phiếu và kết quả áp dụng tại bước thanh toán. Không suy đoán khả năng cộng dồn. |
 
-### 5.3 Bảng cỡ giày
+## **3.2   Hủy hoặc thay đổi**
 
-| Chiều dài bàn chân (cm) | EU | US nam | US nữ |
-| --- | --- | --- | --- |
-| 22,5 | 36 | 4 | 5,5 |
-| 23,5 | 37,5 | 5 | 6,5 |
-| 24,5 | 39 | 6,5 | 8 |
-| 25,5 | 40,5 | 7,5 | 9 |
-| 26,5 | 42 | 8,5 | 10 |
-| 27,5 | 43 | 9,5 | 11 |
-| 28,5 | 44,5 | 10,5 | 12 |
+Trước trạng thái “Đã đóng gói”, khách được hủy hoặc điều chỉnh miễn phí. Kiểm tra trạng thái khi tiếp nhận, xác nhận thay đổi và thông báo lại tổng tiền nếu nội dung đơn thay đổi.
 
-Đo bàn chân vào buổi tối, khi đang đứng. Giày chạy bộ nên dư khoảng 1 cm trước ngón chân dài nhất.
+Từ trạng thái “Đã đóng gói”, chuyển nhân viên kiểm tra khả năng xử lý. Chưa có căn cứ để xác nhận miễn phí hoặc tự áp dụng phí mới.
 
-## 6. Bảo hành và bảo quản sản phẩm
+Đơn trả trước đã hủy được hoàn trong 5–7 ngày làm việc. Trường hợp trả hàng đã nhận áp dụng lịch riêng tại chương 5\.
 
-StrideFit sửa, đổi hoặc hoàn tiền cho sản phẩm có lỗi sản xuất trong 90 ngày với quần áo và phụ kiện, và trong 6 tháng với giày, tính từ ngày nhận hàng.
+**Nếu đã trừ tiền nhưng đơn chưa xác nhận, ghi nhận mã đơn và mã giao dịch để đối soát. Không yêu cầu thanh toán lại khi chưa rõ kết quả.**
 
-### 6.1 Phạm vi bảo hành
+**CHƯƠNG  04**
 
-| Được bảo hành | Không được bảo hành |
-| --- | --- |
-| Bung đường may, tuột chỉ | Hao mòn thông thường, gồm mòn đế và xù lông vải |
-| Đế giày bong khỏi thân giày | Hư hỏng do sấy máy, thuốc tẩy hoặc ủi trái với nhãn hướng dẫn |
-| Hỏng khóa kéo, cúc bấm, dây rút | Vết cắt, cháy, thú cưng cắn và tai nạn |
-| Ra màu ở lần giặt đầu dù đã làm theo nhãn hướng dẫn | Không vừa ý về độ vừa vặn sau khi đã sử dụng |
-| Hình in hoặc logo bong tróc trong thời hạn bảo hành | Sản phẩm mua từ nơi bán không được ủy quyền |
+# **Giao nhận, kiểm hàng và sự cố**
 
-### 6.2 Cách yêu cầu bảo hành
+Kiểm tra phương thức khách chọn trước khi tính phí. Các ngưỡng miễn phí dưới đây áp dụng cho giao tiêu chuẩn.
 
-1. Gửi mã đơn và 2 đến 3 ảnh chụp rõ lỗi qua mục Đơn hàng của tôi, email care@stridefit.example, hoặc mang sản phẩm đến cửa hàng.
-2. StrideFit phản hồi trong 2 ngày làm việc.
-3. Yêu cầu được duyệt sẽ được đổi sản phẩm cùng loại. Nếu hết hàng, khách chọn sản phẩm khác cùng giá trị hoặc nhận hoàn đủ tiền.
+| Phương thức | Phí | Điều kiện và thời gian |
+| :---- | :---- | :---- |
+| **Tiêu chuẩn** | 20.000 đ nếu chưa đủ điều kiện miễn phí | Hà Nội và TP.HCM trong 1–2 ngày. Tỉnh, thành khác trong 2–4 ngày. |
+| **Giao nhanh 4H** | 35.000 đ | Đặt trước 17:00. Kiểm tra lựa chọn 4H trên đơn. Không tự chuyển ưu đãi giao tiêu chuẩn sang 4H. |
+| **Nhận tại Giấc Mơ Sữa Việt** | Miễn phí | Nhận sau 1 giờ. Kiểm tra xác nhận đơn và giờ cửa hàng 7:30–21:30 trước khi đến. |
 
-### 6.3 Hướng dẫn bảo quản
+## **4.1   Kiểm tra miễn phí giao tiêu chuẩn**
 
-- Giặt vải kỹ thuật bằng nước lạnh (từ 30°C trở xuống), lộn trái, giặt chung với đồ cùng màu.
-- Không dùng nước xả vải vì làm giảm khả năng thấm hút mồ hôi.
-- Phơi trong bóng râm. Không sấy máy, không ủi lên hình in.
-- Vệ sinh giày bằng tay với bàn chải mềm. Không giặt máy, không hong gần nguồn nhiệt.
-- Nên thay giày chạy bộ sau khoảng 600 đến 800 km sử dụng.
+Chỉ cần đáp ứng một trong các điều kiện dưới đây. Nếu chưa rõ giá trị xét ngưỡng trước hay sau khi dùng điểm, đối chiếu phí ở bước xác nhận đơn.
 
-## 7. Hội viên StrideClub
+| Đối tượng | Điều kiện |
+| :---- | :---- |
+| **Đơn thông thường** | Từ 300.000 đ, bao gồm đúng 300.000 đ |
+| **Hội viên Sao Bạc** | Từ 150.000 đ, bao gồm đúng 150.000 đ |
+| **Hội viên Mặt Trời Vàng** | Mọi đơn |
+| **Đơn giao định kỳ** | Từ 1 thùng mỗi đơn giao định kỳ |
 
-StrideClub miễn phí tham gia và tích 1 điểm cho mỗi 10.000 đ chi tiêu; mỗi điểm trị giá 100 đ khi mua hàng lần sau.
+## **4.2   Kiểm hàng và xử lý sai lệch**
 
-### 7.1 Hạng và quyền lợi
+Đối chiếu số lượng, quy cách, thùng, hộp và tem QR trước khi nhận. Chỉ kiểm ngoại quan, không mở nắp hoặc cắm ống hút để thử.
 
-| Quyền lợi | Đồng | Bạc | Vàng |
-| --- | --- | --- | --- |
-| Chi tiêu trong 12 tháng gần nhất | Dưới 3.000.000 đ | 3.000.000 đến 9.999.999 đ | Từ 10.000.000 đ |
-| Điểm cho mỗi 10.000 đ | 1 | 1,5 | 2 |
-| Thời hạn trả hàng | 30 ngày | 30 ngày | 45 ngày |
-| Miễn phí giao tiêu chuẩn cho đơn từ | 800.000 đ | 500.000 đ | Mọi đơn |
-| Voucher sinh nhật | 10% | 15% | 20% |
-| Mua trước đợt giảm giá | Không | Trước 24 giờ | Trước 48 giờ |
+| Tình huống | Phản hồi và hành động |
+| :---- | :---- |
+| **Trễ quá 2 ngày làm việc** | Đối chiếu lịch hẹn với thời điểm giao thực tế. Hoàn phí giao đã thu và tặng 50 điểm KidClub. Nếu chưa rõ cách ghi điểm, chuyển nhân viên. |
+| **Hộp móp hoặc QR trầy** | Báo trong 48 giờ từ khi nhận kèm ảnh phần bị hỏng để đổi mới miễn phí. Tránh chụp thông tin người nhận. |
+| **Sai hoặc thiếu hàng** | Ghi nhận mã đơn, số lượng thực nhận và ảnh liên quan. Chuyển nhân viên đối chiếu, chưa hứa mức bồi hoàn. |
 
-### 7.2 Quy định về điểm
+**CHƯƠNG  05**
 
-- Điểm được cộng khi đơn chuyển sang trạng thái Đã giao.
-- Điểm hết hạn sau 12 tháng kể từ ngày tích.
-- Mỗi lần đổi tối thiểu 50 điểm, tối đa bằng 30% giá trị đơn hàng.
-- Không tích điểm khi mua thẻ quà tặng và trên phí vận chuyển.
-- Điểm gắn với cá nhân, không chuyển nhượng và không quy đổi thành tiền mặt.
+# **Đổi trả, kiểm định và hoàn tiền**
 
-### 7.3 Xét hạng
+Phân loại ngay khi tiếp nhận. Hàng đặt nhầm, lỗi giao nhận và nghi ngờ mất an toàn thực phẩm có cách xử lý riêng.
 
-Hạng được tính lại vào ngày đầu mỗi tháng, dựa trên chi tiêu 12 tháng trước đó sau khi trừ hàng đã trả.
+## **5.1   Điều kiện đổi trả thông thường**
 
-## 8. Khuyến mãi và thẻ quà tặng
+Đề nghị trong 14 ngày kể từ khi nhận hàng. Sản phẩm phải đồng thời còn nguyên màng co, chưa mở nắp và còn hạn sử dụng tối thiểu 60 ngày. Xác minh ngày nhận và hạn in trên bao bì. Nếu quy cách không có màng co, chuyển nhân viên xác minh.
 
-Mỗi đơn dùng được một mã voucher; mã này được dùng chung với điểm StrideClub nhưng không dùng chung với voucher khác.
+| Nguyên nhân | Phí thu hồi | Hướng dẫn |
+| :---- | :---- | :---- |
+| **Khách đặt nhầm** | 20.000 đ tại nhà | Xác nhận khách đồng ý với phí trước khi hẹn thu hồi. |
+| **Khách trả tại cửa hàng** | Miễn phí | Mang sản phẩm và thông tin đơn đến Giấc Mơ Sữa Việt. |
+| **Lỗi thuộc Vinamilk** | Miễn phí | Ghi nhận lỗi, tổ chức tiếp nhận và thông báo kết quả kiểm tra. |
+| **Nghi ngờ mất an toàn** | Chờ phân loại | Ưu tiên xử lý theo chương 7\. Không dùng điều kiện đổi trả thông thường để bác phản ánh. |
 
-### 8.1 Quy định về voucher
+## **5.2   Kiểm định và hoàn tiền**
 
-- Voucher áp dụng cho sản phẩm nguyên giá, trừ khi điều khoản của voucher ghi khác.
-- Voucher không áp dụng cho thẻ quà tặng, phí vận chuyển và hàng Final Sale.
-- Nếu khách trả một phần đơn hàng, mức giảm của voucher được chia theo tỷ lệ giá từng sản phẩm; tiền hoàn là số tiền khách thực trả cho sản phẩm bị trả.
-- Voucher hết hạn không được gia hạn hoặc cấp lại.
-- **Điều chỉnh giá:** nếu sản phẩm giảm giá trong 7 ngày kể từ ngày nhận hàng, khách có thể yêu cầu nhận phần chênh lệch dưới dạng điểm StrideClub. Không áp dụng cho flash sale dưới 24 giờ.
+Ghi nhận thời điểm tiếp nhận hàng trả. Thời gian kiểm định là 2 ngày. Sau kiểm định, nếu đủ điều kiện hoàn, thông báo kết quả và áp dụng thời gian tương ứng bên dưới.
 
-### 8.2 Thẻ quà tặng
+| Phương thức ban đầu | Thời gian hoàn sau kiểm định |
+| :---- | :---- |
+| **Ví điện tử** | 1–3 ngày |
+| **Ngân hàng hoặc COD** | 3–5 ngày |
+| **Thẻ quốc tế** | 5–7 ngày |
+| **Phiếu quà tặng hoặc thanh toán kết hợp** | Chưa có lịch riêng. Chuyển nhân viên đối soát từng phần trước khi hẹn khách. |
 
-| Quy định | Chi tiết |
-| --- | --- |
-| Mệnh giá | 200.000, 500.000, 1.000.000 hoặc 2.000.000 đ |
-| Hạn sử dụng | 12 tháng kể từ ngày mua |
-| Nơi sử dụng | Website, ứng dụng và mọi cửa hàng |
-| Dùng một phần | Được, số dư giữ lại trên thẻ |
-| Hoàn tiền hoặc đổi tiền mặt | Không áp dụng |
-| Mất thẻ | Chỉ cấp lại khi có email mua hàng hoặc hóa đơn gốc |
+**Các mốc hoàn sau trả hàng tính theo “ngày” như hồ sơ dự án. Riêng hoàn do hủy đơn trả trước được ghi theo ngày làm việc.**
 
-## 9. Quyền riêng tư và dữ liệu
+Hàng đã mở, đã cắm ống hút hoặc có nghi vấn vệ sinh phải được tách khỏi hàng bán. Không đề nghị khách nếm thử để chứng minh lỗi.
 
-StrideFit chỉ thu thập dữ liệu cần thiết để xử lý đơn hàng và vận hành StrideClub, và không bao giờ bán dữ liệu khách hàng.
+**CHƯƠNG  06     /     DÀNH CHO PHỤ HUYNH**
 
-### 9.1 Dữ liệu thu thập và mục đích
+# **Bốn bước mở một câu chuyện**
 
-| Dữ liệu | Mục đích | Thời gian lưu |
-| --- | --- | --- |
-| Họ tên, số điện thoại, địa chỉ giao hàng | Giao hàng, liên hệ về đơn hàng | 5 năm sau đơn hàng cuối |
-| Email | Xác nhận đơn, hóa đơn, tiếp thị nếu khách đồng ý | Đến khi khách hủy đăng ký hoặc xóa tài khoản |
-| Lịch sử mua hàng | Đổi trả, bảo hành, xét hạng StrideClub | 5 năm sau đơn hàng cuối |
-| Thông tin thanh toán | Do đơn vị thanh toán xử lý. StrideFit không lưu số thẻ | Không lưu |
-| Nội dung trò chuyện với Stridey | Trả lời câu hỏi, cải thiện chất lượng trả lời | 12 tháng |
+Phụ huynh chủ động chọn và đọc duyệt. Trẻ chỉ tiếp nhận câu chuyện cùng cha mẹ. Web App kể chuyện mở trong trình duyệt di động, không cần tải ứng dụng hoặc đăng nhập.
 
-### 9.2 Khi trò chuyện với Stridey
+| Bước | Thao tác của phụ huynh |
+| :---- | :---- |
+| **01   Chuẩn bị** | Cùng con dùng thức uống theo hướng dẫn trên nhãn. Không tự làm nóng hộp kín. Hình ảnh sữa ấm không thay cho hướng dẫn sử dụng. |
+| **02   Quét mã** | Dùng camera điện thoại quét thẻ hoặc nhãn QR kèm sản phẩm. Kiểm tra trang đích trước khi tiếp tục. Không dùng mã VietQR thanh toán. |
+| **03   Chọn truyện** | Bấm chọn nhóm tuổi, một trong 8 chủ đề, nhân vật Bò hoặc Thỏ, bài học và thời lượng. Chọn tạo truyện. Không nhập thông tin riêng của con. |
+| **04   Đọc duyệt và kể** | Đọc hết truyện trước. Chỉ kể khi phù hợp. Nếu gặp chi tiết gây lo lắng, dừng lại và báo cho nhân viên. Có thể cất điện thoại sau khi đọc duyệt. |
 
-- Stridey là trợ lý AI, không phải con người, và nói rõ điều này ở đầu mỗi cuộc trò chuyện.
-- Stridey không bao giờ hỏi số thẻ, mật khẩu hoặc mã OTP. Khách không nên gửi các thông tin này trong khung chat.
-- Stridey giải thích chính sách. Stridey không duyệt hoàn tiền, không sửa đơn và không xem được thông tin thanh toán. Các yêu cầu đó được chuyển cho nhân viên.
-- Khách có thể yêu cầu gặp nhân viên bất cứ lúc nào bằng cách gõ **nhân viên**.
+## **6.1   Nhóm tuổi và độ dài**
 
-### 9.3 Quyền của khách hàng
+| Nhóm tuổi | Độ dài mục tiêu | Gợi ý kể chuyện |
+| :---- | :---- | :---- |
+| **3–5 tuổi** | Khoảng 180 từ | Dùng câu ngắn. Hỏi con nhận ra cảm xúc nào. |
+| **6–8 tuổi** | Khoảng 280 từ | Dừng ở lúc nhân vật cần quyết định. Mời con chọn cách xử lý. |
+| **9–11 tuổi** | Khoảng 380 từ | Hỏi vì sao nhân vật làm như vậy và lựa chọn khác có thể dẫn tới điều gì. |
 
-Khách có thể yêu cầu xem, chỉnh sửa hoặc xóa dữ liệu cá nhân, và rút lại đồng ý nhận tiếp thị, bằng cách gửi email đến privacy@stridefit.example. StrideFit phản hồi trong 7 ngày làm việc. StrideFit xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.
+Toàn bộ truyện phải nằm trong khung 150–420 từ. Nhóm tuổi kể chuyện khác với phân khúc khách hàng. Ví dụ, trẻ 6 tuổi thuộc PK1 nhưng dùng nhóm kể chuyện 6–8 tuổi.
 
-## 10. Liên hệ và chuyển tiếp cho nhân viên
+## **6.2   Khi quá giới hạn**
 
-Stridey trả lời câu hỏi về chính sách 24/7; nhân viên hỗ trợ làm việc từ 8:00 đến 21:00 hằng ngày.
+Tối đa 3 lượt tạo cho mỗi phiên trong một giờ. Khi hết lượt, cha mẹ có thể tiếp tục kể truyện đang mở hoặc thử lại khi có lượt. Không yêu cầu tạo tài khoản, cung cấp tên con hoặc thanh toán để tiếp tục.
 
-### 10.1 Kênh liên hệ
+**Danh sách tên 8 chủ đề, bài học và các mức thời lượng chờ duyệt. Không tự thêm lựa chọn hoặc suy ra số phút từ số từ.**
 
-| Kênh | Cách liên hệ | Giờ hoạt động | Thời gian phản hồi |
-| --- | --- | --- | --- |
-| Chat với Stridey (AI) | Khung chat trên website và ứng dụng | 24/7 | Tức thì |
-| Chat với nhân viên | Gõ **nhân viên** trong khung chat | 8:00 đến 21:00 hằng ngày | Dưới 5 phút |
-| Hotline | 1900 0000 | 8:00 đến 21:00 hằng ngày | Ngay |
-| Email | care@stridefit.example | Mọi lúc | Trong 24 giờ |
-| Cửa hàng | 12 điểm, xem stridefit.example/stores | 9:00 đến 21:30 hằng ngày | Trực tiếp |
+**CHƯƠNG  06     /     VẬN HÀNH NỘI BỘ**
 
-### 10.2 Khi nào nhân viên tiếp nhận
+# **Thẻ QR động và kiểm soát truyện**
 
-Stridey chuyển cuộc trò chuyện cho nhân viên, kèm toàn bộ lịch sử chat, trong các trường hợp sau:
+Các thông số dưới đây là yêu cầu nghiệm thu Pilot 90 ngày. Cần có bằng chứng kiểm thử trước khi công bố khả năng đáp ứng.
 
-| Tình huống | Lý do |
-| --- | --- |
-| Khách yêu cầu gặp người thật | Quyền lựa chọn của khách |
-| Yêu cầu hoàn tiền, đổi hàng hoặc bảo hành cần phê duyệt | Chỉ nhân viên được duyệt tiền và thay đổi đơn |
-| Câu hỏi về một đơn hàng, khoản thanh toán hoặc tài khoản cụ thể | Stridey không xem được dữ liệu đơn hàng và thanh toán |
-| Khiếu nại, hoặc khách đang bức xúc | Cần sự cân nhắc và thấu cảm của con người |
-| Chấn thương, vấn đề an toàn hoặc pháp lý | Cần trưởng nhóm đã được đào tạo |
-| Câu trả lời không có trong sổ tay này | Stridey không đoán |
+## **6.3   Phát hành và thay đổi trang đích**
 
-Ngoài giờ làm việc, Stridey ghi lại họ tên, số điện thoại và câu hỏi của khách; nhân viên gọi lại trước 10:00 sáng hôm sau.
+Phát kèm sản phẩm 3.000–5.000 thẻ QR động hoặc nhãn dán rời tại 2–3 điểm chạm Giấc Mơ Sữa Việt ở Hà Nội và TP.HCM. Không in cố định đường dẫn thử nghiệm lên bao bì thương mại.
 
-### 10.3 Khiếu nại
+Lập danh sách lô thẻ, điểm phát, đích đã duyệt và người phụ trách. Quét mẫu trước khi phát và sau mỗi lần đổi đích. Khi phát hiện sai đích, ngắt điều hướng và giữ thẻ chưa phát. Chỉ mở lại sau khi xác minh.
 
-1. Nhân viên xác nhận đã tiếp nhận khiếu nại trong 24 giờ.
-2. Nhân viên giải quyết hoặc cập nhật tiến độ trong 3 ngày làm việc.
-3. Nếu khách chưa hài lòng, trưởng nhóm Trải nghiệm khách hàng xem xét lại trong 5 ngày làm việc. Quyết định của trưởng nhóm là quan điểm cuối cùng của StrideFit.
+## **6.4   Ba lớp kiểm duyệt và hai bước con người tham gia**
 
-## 11. Hỏi đáp nhanh
+| Điểm kiểm soát | Quy trình đề xuất và điều kiện dừng |
+| :---- | :---- |
+| **Lớp 1 · Đầu vào** | Chỉ nhận lựa chọn có sẵn. Kiểm tra giá trị hợp lệ và lọc từ khóa. Từ chối dữ liệu lạ hoặc dữ liệu có thể nhận diện trẻ. |
+| **Lớp 2 · Chỉ dẫn hệ thống RODES** | Dùng phiên bản đã duyệt, quy định vai trò kể chuyện, mục tiêu, tình huống, ví dụ và giới hạn. Mỗi truyện có một vấn đề, lựa chọn, hệ quả và cách sửa phù hợp lứa tuổi. |
+| **Lớp 3 · Ngữ nghĩa** | Kiểm tra độ tuổi, tính nhất quán, độ dài, hành vi nguy hiểm và thông tin sai. Kết quả không đạt hoặc bộ lọc lỗi thì không hiển thị. |
+| **Phụ huynh** | Đọc duyệt từng truyện trước khi kể. Không tự động phát cho trẻ khi có kết quả. |
+| **Chuyên gia nội dung trẻ em** | Hậu kiểm ngẫu nhiên 20% truyện mỗi ngày và 100% lượt báo cáo. Ghi lỗi, hành động khắc phục và kết quả kiểm tra lại. |
 
-Câu trả lời ngắn cho 15 câu khách hỏi nhiều nhất. Mỗi câu dẫn về mục chứa quy định đầy đủ.
+## **6.5   Năng lực và chi phí**
 
-| # | Câu hỏi | Trả lời | Mục |
-| --- | --- | --- | --- |
-| 1 | Tôi có bao lâu để trả hàng? | 30 ngày kể từ ngày nhận, hoặc 45 ngày với hội viên Vàng. Sản phẩm phải chưa mặc, chưa giặt, còn tem mác. | 4.1 |
-| 2 | Giày đã đi ra ngoài có trả được không? | Không. Giày chỉ được đi thử trong nhà và đế phải sạch. | 4.1 |
-| 3 | Hàng giảm giá có trả được không? | Được, trừ hàng có nhãn Final Sale (giảm từ 50% trở lên). | 4.2 |
-| 4 | Tất hoặc đồ lót có trả được không? | Chỉ khi chưa mở niêm phong, hoặc sản phẩm bị lỗi. | 4.2 |
-| 5 | Trả hàng tốn bao nhiêu? | Miễn phí tại cửa hàng. Lấy tận nơi mất 30.000 đ nếu đổi ý, miễn phí nếu hàng lỗi hoặc StrideFit sai sót. | 4.4 |
-| 6 | Khi nào tôi nhận được tiền hoàn? | Sau khi đạt kiểm tra: 5 đến 7 ngày làm việc về thẻ, 1 đến 3 ngày về ví, 3 đến 5 ngày về tài khoản ngân hàng. | 4.5 |
-| 7 | Tôi trả COD thì hoàn tiền thế nào? | Chuyển khoản vào tài khoản ngân hàng bạn cung cấp, trong 3 đến 5 ngày làm việc sau khi đạt kiểm tra. | 4.5 |
-| 8 | Đổi cỡ có mất phí không? | Lần đổi cỡ hoặc màu đầu tiên của mỗi đơn miễn phí. Các lần sau 30.000 đ, hoặc miễn phí tại cửa hàng. | 5.1 |
-| 9 | Phí giao hàng bao nhiêu? | Tiêu chuẩn 30.000 đ, miễn phí từ 800.000 đ. Giao nhanh 55.000 đ, giao trong ngày 45.000 đ. | 3.1 |
-| 10 | Bao lâu thì nhận được hàng? | Giao tiêu chuẩn mất 1 đến 2 ngày làm việc ở Hà Nội và TP. Hồ Chí Minh, 3 đến 5 ngày ở tỉnh thành khác. | 3.1 |
-| 11 | Tôi có hủy đơn được không? | Được, miễn phí, cho đến khi đơn chuyển sang Đã đóng gói. | 2.4 |
-| 12 | StrideFit có giao ra nước ngoài không? | Không. StrideFit chỉ giao trong lãnh thổ Việt Nam. | 3.1 |
-| 13 | Bảo hành bao lâu? | 90 ngày với quần áo và phụ kiện, 6 tháng với giày, áp dụng cho lỗi sản xuất. | 6 |
-| 14 | Tôi dùng hai mã voucher được không? | Không. Mỗi đơn một voucher, được dùng chung với điểm StrideClub. | 8 |
-| 15 | Làm sao để gặp nhân viên? | Gõ **nhân viên** trong khung chat hoặc gọi 1900 0000, từ 8:00 đến 21:00 hằng ngày. | 10.1 |
+Mục tiêu phản hồi ≤ 8 giây. Giới hạn 3 lượt/phiên/giờ phía máy chủ. Đặt trần chi phí bắt buộc (Hard Billing Cap) ≤ 150 VNĐ/truyện, tính cả lần thử lại. Nếu không bảo đảm trần, dừng gọi API và báo tạm gián đoạn.
+
+**Web App độc lập trong Pilot. Không kết nối ERP, CRM hoặc CDP lõi. Không lấy hồ sơ mua hàng để tạo truyện.**
+
+**CHƯƠNG  07**
+
+# **Chất lượng sản phẩm và hỗ trợ QR**
+
+Ưu tiên an toàn của người dùng. Quyết định bảo hành sản phẩm và nghĩa vụ tiếp nhận phản ánh an toàn là hai việc riêng.
+
+## **7.1   Phân loại chất lượng**
+
+| Dấu hiệu hoặc kết luận | Hướng xử lý |
+| :---- | :---- |
+| **Xác định lỗi chất lượng từ nhà sản xuất** | Đổi mới 100% sản phẩm lỗi. Ghi nhận mã lô và kết quả xác minh. Không thu phí thu hồi do lỗi thuộc Vinamilk. |
+| **Bảo quản trên 35°C, dưới nắng gắt hoặc đã cắm ống hút** | Thuộc diện loại trừ bảo hành thông thường của dự án. Vẫn tiếp nhận và đánh giá khi có nghi vấn an toàn. Không suy ra nguyên nhân chỉ từ việc hộp đã mở. |
+| **Mùi, màu, trạng thái bất thường hoặc nghi có người bị ảnh hưởng** | Ngừng dùng. Không nếm lại. Giữ hộp, mã lô, hạn dùng và phần còn lại nếu an toàn. Chuyển ngay bộ phận chất lượng. Nếu có dấu hiệu ảnh hưởng sức khỏe, ưu tiên hỗ trợ y tế. |
+
+Ngưỡng 35°C là điều kiện loại trừ trong hồ sơ, không phải chỉ dẫn bảo quản đầy đủ. Tuân theo nhãn của sản phẩm thực tế.
+
+## **7.2   Xác định đúng loại lỗi QR**
+
+| Vấn đề | Thao tác và chuyển tiếp |
+| :---- | :---- |
+| **Mã trầy hoặc hộp móp khi nhận** | Chụp riêng phần lỗi và báo trong 48 giờ để đổi mới miễn phí. Không gửi hình ảnh trẻ. |
+| **Mã nguyên vẹn, camera không nhận** | Đặt thẻ phẳng, đủ sáng và đưa toàn bộ mã vào khung. Nếu vẫn lỗi, báo nhân viên kiểm tra mẫu cùng lô. |
+| **Đã quét nhưng trang không mở** | Kiểm tra kết nối và trình duyệt. Ghi nhận thời điểm, thông báo lỗi và lô thẻ nếu có. Chuyển kỹ thuật kiểm tra đích QR. |
+| **Trang lạ hoặc yêu cầu dữ liệu trẻ** | Đóng trang, không nhập thông tin. Báo ngay để kiểm tra thẻ, tạm ngắt đích và xử lý theo chương 9\. |
+| **Truyện chưa phù hợp** | Dừng kể. Nêu nhóm tuổi và loại vấn đề. Không gửi lại thông tin riêng của trẻ. Chuyển chuyên gia hậu kiểm. |
+
+**CHƯƠNG  08**
+
+# **Hội viên KidClub và sử dụng điểm**
+
+Kiểm tra hạng hội viên đang hiển thị trên kênh mua. Không xác định hạng chỉ từ một hóa đơn hoặc từ lượt quét mã kể chuyện.
+
+## **8.1   Ngưỡng hạng và giao tiêu chuẩn**
+
+| Hạng | Giá trị xét hạng | Điều kiện miễn phí |
+| :---- | :---- | :---- |
+| **Mầm Xanh** | Dưới 2.000.000 đ | Đơn từ 300.000 đ |
+| **Sao Bạc** | Từ 2.000.000 đ đến dưới 6.000.000 đ | Đơn từ 150.000 đ |
+| **Mặt Trời Vàng** | Từ 6.000.000 đ trở lên | Mọi đơn |
+
+Đúng 2.000.000 đ thuộc Sao Bạc. Đúng 6.000.000 đ thuộc Mặt Trời Vàng. Đơn giao định kỳ từ 1 thùng được miễn phí giao tiêu chuẩn theo điều kiện riêng, không phụ thuộc hạng.
+
+## **8.2   Phân biệt tích điểm và dùng điểm**
+
+Khi dùng điểm, 1 điểm tương ứng 100 đ. Tổng giá trị quy đổi không vượt quá 30% giá trị đơn và không vượt số điểm khả dụng. Hệ thống thanh toán cần xác nhận giá trị đơn dùng làm căn cứ.
+
+| Nội dung | Quy tắc tra cứu |
+| :---- | :---- |
+| **Giá trị có thể dùng** | Lấy mức thấp hơn giữa số điểm khả dụng × 100 đ và 30% × giá trị đơn đủ điều kiện. |
+| **Điểm được tích** | Chưa có tỷ lệ tích theo chi tiêu, kỳ xét hạng, hạn dùng điểm hoặc quy tắc làm tròn. Không đảo ngược tỷ lệ quy đổi để tính điểm mới. |
+| **Điểm do giao trễ** | Tặng 50 điểm khi trễ quá 2 ngày làm việc, cùng với hoàn phí giao đã thu. Không đồng nhất với điểm tích theo mua hàng. |
+| **Đối soát** | Nếu thiếu điểm, ghi mã đơn và hạng hiển thị. Chuyển nhân viên kiểm tra lịch sử ghi nhận. Không yêu cầu thông tin của trẻ. |
+
+## **8.3   Câu trả lời khi chưa đủ dữ kiện**
+
+“Mình có thể giúp anh/chị kiểm tra mức dùng điểm. Số điểm được cộng sau mua cần đối chiếu theo chương trình của đơn này. Anh/chị vui lòng gõ ‘nhân viên’ để được hỗ trợ.”
+
+**CHƯƠNG  09**
+
+# **Quyền riêng tư và dữ liệu trẻ em**
+
+Zero-PII là yêu cầu thiết kế của luồng kể chuyện. Dự án không thu thập dữ liệu nhận diện trẻ. Mọi thay đổi phải được rà soát trước khi triển khai.
+
+## **9.1   Ranh giới dữ liệu**
+
+| Điểm tiếp xúc | Quy tắc bắt buộc hoặc biện pháp đề xuất |
+| :---- | :---- |
+| **Trên màn hình** | Chỉ chọn nhóm tuổi và các nút nội dung. Không yêu cầu tên thật, tên thân mật, ngày sinh, giới tính định danh, trường học hay hình ảnh của trẻ. Không mở ô nhập tự do. |
+| **Nhà cung cấp AI** | Chỉ chuyển lựa chọn cần để tạo truyện. Cấm dùng dữ liệu người dùng huấn luyện mô hình công cộng. Kiểm tra điều khoản, cấu hình lưu và việc chuyển dữ liệu trước khi phát hành. |
+| **Phiên và nhật ký** | Dùng bộ đếm phiên tạm thời, không liên kết hồ sơ hội viên. Kiểm tra IP, cookie, nhật ký lỗi và công cụ theo dõi. Không mặc định dữ liệu kỹ thuật là vô danh. |
+| **Hậu kiểm và hỗ trợ** | Chuyên gia chỉ xem nội dung cần thiết đã loại thông tin định danh. Ảnh lỗi chỉ chụp sản phẩm. Dữ liệu người lớn phục vụ đơn hàng được xử lý riêng, không gửi vào luồng kể chuyện. |
+
+## **9.2   Khi vô tình nhận dữ liệu cá nhân**
+
+Dừng chuyển tiếp, cô lập phần dữ liệu bị ảnh hưởng, giới hạn quyền xem và báo Pháp chế cùng bộ phận an toàn thông tin. Ghi thời điểm phát hiện, loại dữ liệu và nơi đã chuyển. Không sao chép thông tin trẻ vào phiếu xử lý chung.
+
+Xác định trách nhiệm, phạm vi ảnh hưởng, yêu cầu ngừng xử lý, xóa hoặc lưu chứng cứ theo căn cứ hợp pháp. Nếu thuộc khoản 1 Điều 23 Luật 91/2025/QH15, chủ thể có nghĩa vụ phải thông báo cơ quan chuyên trách chậm nhất 72 giờ kể từ khi phát hiện hành vi vi phạm. Không chờ hết quy trình khiếu nại.
+
+## **9.3   Quyền của trẻ và người đại diện**
+
+Theo Điều 24, khi xử lý để công bố hoặc tiết lộ thông tin đời tư, bí mật cá nhân của trẻ từ đủ 7 tuổi, cần sự đồng ý của cả trẻ và người đại diện theo pháp luật. Pilot loại bỏ hoạt động này. Phụ huynh có thể yêu cầu hỗ trợ về dữ liệu qua chương 11\.
+
+**CHƯƠNG  10     /     MA TRẬN  01–04**
+
+# **Rủi ro nội dung, dữ liệu và hạ tầng**
+
+Các nguyên nhân dưới đây là giả thuyết cần kiểm tra khi xảy ra sự cố. Phải xác minh trước khi quy trách nhiệm hoặc công bố kết luận.
+
+| Vấn đề | Nguyên nhân gốc cần kiểm tra | Phòng ngừa kỹ thuật và quy trình | Xử lý khẩn cấp và đầu mối |
+| :---- | :---- | :---- | :---- |
+| **01   Truyện lệch tuổi hoặc có chi tiết sai** | Chỉ dẫn mơ hồ, trộn độ tuổi, mô hình tự thêm sự kiện hoặc bộ lọc bỏ sót ngữ cảnh. | Khóa nhóm tuổi và khung độ dài. Kiểm duyệt 3 lớp. Thử tình huống khó. Phụ huynh duyệt trước. Chuyên gia xem mẫu 20% mỗi ngày và mọi báo cáo. | Nội dung dừng hiển thị truyện, khoanh vùng lựa chọn gây lỗi. Chuyển chuyên gia xem xét, sửa chỉ dẫn và thử lại cả nhóm tuổi liền kề trước khi mở. |
+| **02   Dữ liệu trẻ em bị lộ** | Biểu mẫu, ảnh báo lỗi, nhật ký kỹ thuật hoặc nhà cung cấp lưu thông tin ngoài mục đích. | Tắt nhập tự do và tải ảnh trong luồng truyện. Rà luồng dữ liệu, quyền truy cập, lưu trữ và cam kết không dùng dữ liệu để huấn luyện công cộng. | Kỹ thuật chặn luồng và giới hạn truy cập. Pháp chế đánh giá nghĩa vụ theo Điều 23–24, xử lý yêu cầu của người đại diện và kiểm tra lại trước khi khôi phục. |
+| **03   Phải thay bao bì khi sửa luồng truyện** | In cứng đường dẫn, thiếu quản lý lô thẻ hoặc chưa có phương án quay về bản cũ. | Dùng thẻ QR động rời. Theo dõi lô, điểm phát, lịch đổi đích. Quét kiểm tra trước phát và diễn tập ngắt mã. | Vận hành tạm dừng phát lô bị lỗi, ngắt hoặc chuyển về đích đã duyệt. Quét lại tại điểm bán. Nếu lỗi vật lý, thu thẻ liên quan và thay thẻ. |
+| **04   Mất an toàn hệ thống hoặc trễ tích hợp** | Mở kết nối lõi quá sớm, cấp quyền vượt nhu cầu, phụ thuộc lịch triển khai liên phòng. | Giữ Web App độc lập với ERP, CRM và CDP. Tách quyền quản trị, rà cấu hình và thử khôi phục trước khi phát hành. | IT cô lập thành phần lỗi, thu hồi quyền liên quan và quay về bản ổn định. Đánh giá dữ liệu bị ảnh hưởng. Không mở kết nối lõi để khắc phục tạm. |
+
+**Điều kiện mở lại đề xuất • Chủ trì ghi rõ lỗi, phạm vi, bản sửa, kết quả thử lại và người đồng ý khôi phục. QR sai đích và rủi ro thực phẩm phải được đánh giá riêng.**
+
+**CHƯƠNG  10     /     MA TRẬN  05–08**
+
+# **Rủi ro chi phí, truyền thông và an toàn**
+
+Khi có nhiều sự cố cùng lúc, ưu tiên bảo vệ con người và dữ liệu. Việc bù phí, tặng điểm hoặc đổi hàng được giải quyết theo đúng nhánh chính sách.
+
+| Vấn đề | Nguyên nhân gốc cần kiểm tra | Phòng ngừa kỹ thuật và quy trình | Xử lý khẩn cấp và đầu mối |
+| :---- | :---- | :---- | :---- |
+| **05   Lạm dụng lượt tạo và vượt chi phí API** | Bấm lặp, yêu cầu trùng, tự thử lại không giới hạn hoặc chỉ cảnh báo sau khi đã chi. | Kiểm soát 3 lượt/phiên/giờ ở máy chủ. Chặn yêu cầu trùng. Tính ngân sách trước khi gọi và áp trần 150 VNĐ/truyện kể cả lượt thử lại. | IT dừng gọi API khi không kiểm soát được trần. Báo tạm gián đoạn. Đối soát với tài chính, thử lại cơ chế chặn trước khi mở. Không yêu cầu dữ liệu trẻ để chống lạm dụng. |
+| **06   Quảng cáo sai công dụng** | Diễn giải tên sản phẩm thành kết quả sinh lý, thêm thông tin thiếu chứng cứ hoặc tái sử dụng bản chưa duyệt. | Marketing quản lý mẫu đã duyệt cho bao bì, điểm bán, Web App và Vinabee. Pháp chế đối chiếu hồ sơ sản phẩm, phân loại và quy định hiện hành. | Dừng phát hành, gỡ hoặc che nội dung sai, lưu bản đối chứng. Pháp chế đánh giá yêu cầu đính chính. Cập nhật đồng thời kênh bán và kịch bản tư vấn. |
+| **07   Phụ huynh bỏ cuộc khi quét QR** | Thẻ khó thấy, ánh sáng phản chiếu, nhầm mã thanh toán, quá nhiều thao tác hoặc tải chậm. | Thử quét tại quầy. Hướng dẫn 4 bước. Không yêu cầu đăng nhập. Dùng nút chọn, kiểm tra thời gian phản hồi ≤ 8 giây. | Nhân viên chỉ đúng mã, hướng dẫn phụ huynh tự quét. Nếu lỗi lặp, kiểm tra lô và đích. Chuyển kỹ thuật hoặc thay thẻ lỗi. Không tự chọn nội dung thay phụ huynh. |
+| **08   Phản ánh về sữa sau khi cắm ống hút** | Có thể do lô sản xuất, vận chuyển, bảo quản hoặc nhiễm sau mở. Chưa thể kết luận chỉ từ trạng thái ống hút. | Hướng dẫn kiểm ngoại quan, bảo quản theo nhãn và giữ mã lô. Tập huấn tách bảo hành khỏi phản ánh an toàn. | CSKH đề nghị ngừng dùng, ưu tiên hỗ trợ y tế nếu cần. Chất lượng truy xuất lô, xem xét cách ly, dừng bán hoặc thu hồi theo căn cứ. Phản hồi sau xác minh. |
+
+**Không chờ khách cung cấp đủ ảnh mới tiếp nhận cảnh báo an toàn. Không công bố nguyên nhân hoặc phạm vi thu hồi khi chưa có kết luận có thẩm quyền.**
+
+**CHƯƠNG  10     /     ĐIỀU HÀNH PILOT**
+
+# **Kiểm soát trước khi mở rộng**
+
+Bảng dưới là kế hoạch vận hành đề xuất. Các bước cần được phân công và phê duyệt trước khi áp dụng cho hệ thống thật.
+
+## **10.1   Bằng chứng cần có ở từng giai đoạn**
+
+| Giai đoạn | Việc phải kiểm tra | Bằng chứng đề xuất |
+| :---- | :---- | :---- |
+| **Trước khi phát QR** | Duyệt danh mục 8 chủ đề và chỉ dẫn RODES. Thử từng nhóm tuổi, mã lỗi, thay đích, ngắt khẩn cấp, trần chi phí và giới hạn phiên. | Bản duyệt nội dung, biên bản kiểm thử và danh mục lô thẻ. |
+| **Trong 90 ngày** | Theo dõi lượt tạo, thời gian phản hồi, chi phí, kết quả hậu kiểm và khiếu nại theo nhóm. Không lập hồ sơ trẻ. | Bảng tổng hợp không định danh, nhật ký khắc phục và quyết định tạm dừng. |
+| **Kết thúc Pilot** | So sánh kết quả với từng yêu cầu. Ghi rõ điểm chưa đạt, trách nhiệm và biện pháp sửa. Tách quyết định tiếp tục thử nghiệm khỏi phát hành thương mại. | Biên bản quyết định mở rộng, thử lại hoặc dừng. |
+| **Trước thương mại** | Rà nhãn, giá, quyền lợi, quy định dữ liệu, hồ sơ an toàn và năng lực hỗ trợ. Thẩm định lại nếu thay đổi kiến trúc. | Bản chính sách được duyệt, ngày hiệu lực và phương án hỗ trợ thẻ đã phát. |
+
+## **10.2   Cách kiểm chứng các chỉ tiêu**
+
+Đếm riêng truyện đã tạo, lượt lỗi và lượt bị chặn. Đối chiếu số truyện được lấy mẫu ngẫu nhiên với tổng truyện tạo trong ngày. Theo dõi thêm số báo cáo đã được xem trên tổng báo cáo. Duyệt quy tắc làm tròn mẫu trước khi triển khai.
+
+Đo thời gian từ thao tác tạo đến khi có kết quả đã kiểm duyệt. Ghi riêng trường hợp vượt 8 giây. Đối chiếu chi phí từng truyện với trần 150 VNĐ, tránh để số bình quân che mất lượt vượt trần.
+
+## **10.3   Mẫu bàn giao sự cố**
+
+Ghi thời điểm phát hiện, kênh, loại sự cố, lô hàng hoặc phiên bản nội dung nếu có, phạm vi ảnh hưởng, việc đã làm, người phụ trách, hạn phản hồi và bằng chứng đóng vụ việc. Tách thông tin giao dịch khỏi nhật ký kể chuyện.
+
+**CHƯƠNG  11     /     HỖ TRỢ**
+
+# **Kênh hỗ trợ và chuyển tiếp Vinabee**
+
+Dùng đúng kênh theo mục đích. Không yêu cầu gia đình đăng thông tin đơn hàng hoặc hình ảnh trẻ lên kênh công khai.
+
+| Kênh | Phạm vi hỗ trợ |
+| :---- | :---- |
+| **new.vinamilk.com.vn** | Website mua sắm. Tra giá niêm yết, lựa chọn sản phẩm và kiểm tra đơn. |
+| **Ứng dụng Vinamilk** | Mua hàng và đối chiếu thông tin giao dịch. Không bắt buộc tải để mở truyện. |
+| **Giấc Mơ Sữa Việt** | Hệ thống cửa hàng toàn quốc, 7:30–21:30. Nhận hàng và hỗ trợ trả tại quầy. Chỉ điểm Pilot được chọn mới phát thẻ thử nghiệm. |
+| **Tổng đài CSKH 1900 636 979** | 8:00–21:00 hằng ngày. Hỗ trợ đơn hàng, chất lượng, mã QR và khiếu nại. |
+| **Trợ lý ảo Vinabee** | 24/7. Mục tiêu phản hồi dưới 3 giây. Gõ “nhân viên” để chuyển tư vấn viên trong giờ hỗ trợ. |
+
+## **11.1   Quy tắc bàn giao**
+
+Trong khung 8:00–21:00, mục tiêu phản hồi của tư vấn viên dưới 5 phút. Ngoài giờ, Vinabee thông báo khung giờ phục vụ và hướng dẫn ghi nhận yêu cầu. Không hẹn nhân viên phản hồi trong 5 phút ngoài khung giờ.
+
+Chuyển nhân viên khi khách yêu cầu, khi thiếu căn cứ về giá hoặc quyền lợi, khi có tranh chấp, sự cố dữ liệu hay nghi ngờ mất an toàn. Tóm tắt yêu cầu, việc đã làm và nội dung cần quyết định. Không yêu cầu khách khai lại thông tin của trẻ.
+
+## **11.2   Thời hạn xử lý khiếu nại**
+
+| Mốc theo dõi | Trách nhiệm và kết quả |
+| :---- | :---- |
+| **Trong 24 giờ** | CSKH xác nhận tiếp nhận, tóm tắt vấn đề và nêu bước tiếp theo. |
+| **Trong 3 ngày làm việc** | Bộ phận phụ trách đưa ra phương án xử lý và thông báo căn cứ. |
+| **Trong 5 ngày làm việc** | Trưởng bộ phận CX đưa ra quyết định cuối cùng trong quy trình nội bộ và thông báo khách. |
+
+**Đề xuất tính cả ba mốc từ khi nhận khiếu nại, không cộng nối tiếp. Thời hạn này không thay thế nghĩa vụ báo cáo sự cố hoặc thời gian hoàn tiền.**
+
+**CHƯƠNG  11     /     FAQ  01–10**
+
+# **Sản phẩm, giá và giao nhận**
+
+Mẫu trả lời theo hồ sơ Pilot. Chỉ sử dụng với khách khi điều kiện tương ứng đã được phê duyệt cho giao dịch thực tế.
+
+| Câu hỏi của phụ huynh | Câu trả lời chuẩn cho Vinabee và nhân viên |
+| :---- | :---- |
+| **01   Milk Tales dành cho ai?** | Dự án hướng đến gia đình có trẻ 3–11 tuổi. Thức uống kết hợp sữa yến mạch, hạt sen và chuối chín nghiền. Cha mẹ chọn và duyệt truyện. |
+| **02   Sản phẩm có bảo đảm hiệu quả về giấc ngủ không?** | Không có cam kết về tác dụng sinh lý. Sản phẩm được giới thiệu cùng hoạt động đọc và kể chuyện buổi tối của gia đình. |
+| **03   Một hộp, lốc hoặc thùng giá bao nhiêu?** | Chưa có giá được xác nhận trong sổ tay. Anh/chị vui lòng tra đúng quy cách trên new.vinamilk.com.vn hoặc tại Giấc Mơ Sữa Việt. Một lốc có 4 hộp, một thùng có 24 hộp. |
+| **04   Mua định kỳ có giảm giá không?** | Chưa có mức chiết khấu được xác nhận. Đơn định kỳ từ 1 thùng được miễn phí giao tiêu chuẩn theo quy định dự án. |
+| **05   Có thể trả tiền lúc nhận hàng không?** | Có, với đơn online tối đa 3.000.000 đ. Anh/chị chọn COD khi đặt nếu phương thức này được hiển thị. |
+| **06   Mã VietQR giữ đơn bao lâu?** | Đơn chuyển khoản VietQR được giữ tối đa 24 giờ. Mã trên thẻ kể chuyện chỉ mở Web App, không dùng thanh toán. |
+| **07   Tôi đổi đơn hoặc hủy có mất phí không?** | Miễn phí trước khi đơn chuyển sang “Đã đóng gói”. Sau mốc đó, nhân viên cần kiểm tra. Đơn hủy đã trả trước được hoàn trong 5–7 ngày làm việc. |
+| **08   Phí giao tiêu chuẩn là bao nhiêu?** | 20.000 đ. Miễn phí từ 300.000 đ, riêng Sao Bạc từ 150.000 đ. Mặt Trời Vàng và đơn định kỳ từ 1 thùng được miễn phí giao tiêu chuẩn. |
+| **09   Muốn nhận hàng sớm thì chọn cách nào?** | Giao nhanh 4H có phí 35.000 đ khi đặt trước 17:00. Anh/chị cũng có thể chọn nhận tại cửa hàng sau 1 giờ, miễn phí, trong giờ mở cửa. |
+| **10   Nếu giao trễ thì xử lý thế nào?** | Nếu trễ quá 2 ngày làm việc so với lịch hẹn, đơn đủ điều kiện được hoàn phí giao đã thu và tặng 50 điểm KidClub. Anh/chị cung cấp mã đơn để đối chiếu. |
+
+**CHƯƠNG  11     /     FAQ  11–20**
+
+# **Đổi trả, điểm và truyện kể**
+
+Mẫu trả lời theo hồ sơ Pilot. Chỉ sử dụng với khách khi điều kiện tương ứng đã được phê duyệt cho giao dịch thực tế.
+
+| Câu hỏi của phụ huynh | Câu trả lời chuẩn cho Vinabee và nhân viên |
+| :---- | :---- |
+| **11   Tôi có thể mở hộp để kiểm hàng không?** | Anh/chị chỉ kiểm tra ngoại quan thùng, hộp và tem QR. Không mở nắp hoặc cắm ống hút khi kiểm nhận. |
+| **12   Hộp móp hoặc mã bị trầy thì sao?** | Báo trong 48 giờ từ lúc nhận, kèm ảnh phần lỗi để được đổi mới miễn phí. Vui lòng không chụp trẻ hoặc thông tin cá nhân. |
+| **13   Đặt nhầm có được trả không?** | Trong 14 ngày, hàng còn nguyên màng co, chưa mở nắp và còn hạn ít nhất 60 ngày. Thu hồi tại nhà do đặt nhầm phí 20.000 đ. Trả tại cửa hàng miễn phí. |
+| **14   Bao lâu nhận tiền sau trả hàng?** | Sau 2 ngày kiểm định, nếu được chấp thuận, ví điện tử mất 1–3 ngày, ngân hàng hoặc COD 3–5 ngày, thẻ quốc tế 5–7 ngày. |
+| **15   Đã cắm ống hút mới thấy bất thường thì làm gì?** | Ngừng dùng, giữ hộp và mã lô nếu an toàn, báo CSKH. Phản ánh an toàn vẫn được tiếp nhận. Nếu có dấu hiệu ảnh hưởng sức khỏe, ưu tiên hỗ trợ y tế. |
+| **16   Dùng được bao nhiêu điểm KidClub?** | Mỗi điểm quy đổi 100 đ. Tổng giá trị dùng điểm tối đa 30% giá trị đơn và trong phạm vi điểm khả dụng. Tỷ lệ tích mới cần kiểm tra riêng. |
+| **17   Phải tải ứng dụng hay khai tên con không?** | Không. Phụ huynh quét QR để mở trình duyệt, chọn nhóm tuổi và các nút gợi ý. Không đăng nhập, không nhập tên hoặc gửi ảnh trẻ. |
+| **18   Tôi có thể tạo bao nhiêu truyện?** | Tối đa 3 lượt tạo trong mỗi phiên mỗi giờ. Phụ huynh chọn nhóm tuổi 3–5, 6–8 hoặc 9–11, chủ đề, Bò hoặc Thỏ, bài học và thời lượng rồi đọc duyệt. |
+| **19   Nếu truyện có chi tiết không phù hợp thì sao?** | Dừng kể và báo loại vấn đề qua Vinabee hoặc tổng đài. Không cần gửi thông tin trẻ. Chuyên gia nội dung xem xét toàn bộ lượt báo cáo. |
+| **20   Làm sao gặp tư vấn viên?** | Gõ “nhân viên” trong Vinabee hoặc gọi 1900 636 979 từ 8:00–21:00 hằng ngày. Vinabee hỗ trợ tự động 24/7. |
+
+**ĐỐI CHIẾU    /    PHÊ DUYỆT**
+
+# **Căn cứ và nội dung chờ xác nhận**
+
+Các liên kết dưới đây phục vụ thẩm định pháp lý. Kênh phục vụ khách hàng được giới hạn tại chương 11\.
+
+## **Văn bản đối chiếu**
+
+[**Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15**](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf) 
+
+Đối chiếu Điều 23 về thông báo vi phạm và Điều 24 về dữ liệu trẻ em. Kiểm tra vai trò của từng bên trong hoạt động xử lý dữ liệu.
+
+[**Nghị định 356/2025/NĐ-CP**](https://vanban.chinhphu.vn/?docid=216387&pageid=27160) 
+
+Rà soát trách nhiệm và hồ sơ thực hiện Luật Bảo vệ dữ liệu cá nhân theo luồng xử lý thực tế, kể cả bên cung cấp hạ tầng và mô hình.
+
+[**Luật 75/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quảng cáo**](https://vanban.chinhphu.vn/?classid=1&docid=214561&pageid=27160) 
+
+Đối chiếu nội dung truyền thông với hồ sơ và phân loại sản phẩm. Danh mục hạn chế trong chương 1 là quy chuẩn riêng của dự án.
+
+[**Luật An toàn thực phẩm · Văn bản hợp nhất 02/VBHN-VPQH**](https://congbao.chinhphu.vn/tai-ve-van-ban-so-02-vbhn-vpqh-26991-23261) 
+
+Tham chiếu Điều 55 về thu hồi và xử lý thực phẩm không bảo đảm an toàn. Pháp chế cần kiểm tra hiệu lực và văn bản áp dụng tại ngày phát hành.
+
+## **Danh mục cần ký duyệt trước khi dùng với khách**
+
+| Đầu mối đề xuất | Nội dung còn phải xác nhận |
+| :---- | :---- |
+| **Thương mại và CX** | Giá từng quy cách, chiết khấu, cơ sở xét ngưỡng, kỳ xét hạng, quy tắc điểm và hoàn bằng phiếu. Đối chiếu kênh, giờ phục vụ, mức phí và mốc tính thời hạn. |
+| **Sản phẩm và pháp chế** | Tên và nhãn thương mại, thành phần, hướng dẫn dùng, cảnh báo, hồ sơ quảng cáo, điều kiện đổi trả và loại trừ bảo hành. |
+| **Kỹ thuật và nội dung** | Điểm phát, đích QR, danh mục nút, phiên bản RODES, bằng chứng kiểm thử, phạm vi nhật ký, thời hạn lưu, hợp đồng nhà cung cấp và phương án ứng phó. |
+
+**Phiên bản 2.0   •   Ngày hiệu lực, người phê duyệt và phạm vi ban hành đang chờ xác nhận.**
